@@ -32,6 +32,7 @@ markmap:
 
 ## BST
 - Iterative
+  - Binary Search
   - BST Iterator
 - Recursion
   - Range of Roots
