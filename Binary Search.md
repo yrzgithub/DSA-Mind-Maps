@@ -13,6 +13,7 @@ markmap:
       - 1 Left
         - Left Middle
         - Right Middle
+        - Slope
     - Continuous
       - Floating Precision
 - if Condition
